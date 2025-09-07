@@ -1,0 +1,6 @@
+train: /Users/vaibhavmandavkar/Downloads/yolov8-main/mydata/train/images
+val: /Users/vaibhavmandavkar/Downloads/yolov8-main/mydata/valid/images
+
+nc: 10
+
+names: ['car', 'bus', 'person', 'bike', 'truck', 'motor', 'train', 'rider', 'traffic sign', 'traffic light']
